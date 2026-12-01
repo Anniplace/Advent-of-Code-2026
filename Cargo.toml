@@ -1,0 +1,24 @@
+[package]
+name = "advent-of-code-2026"
+description = "Advent of Code 2026 solutions in Rust"
+version = "0.1.0"
+edition = "2024"
+repository = "https://github.com/Anniplace/advent-of-code-2026"
+categories = ["advent-of-code"]
+keywords = ["advent-of-code", "puzzle", "challenge", "rust"]
+license = "MIT"
+
+[lints.clippy]
+correctness = "deny"
+suspicious = "deny"
+style = "deny"
+complexity = "deny"
+perf = "deny"
+pedantic = "deny"
+nursery = "deny"
+cargo = "deny"
+unwrap_used = "deny"
+
+[lints.rust]
+unsafe_code = "forbid"
+warnings = "deny"
